@@ -740,4 +740,11 @@ absButton.addEventListener("click", () => {
     currentOperand.textContent = "abs(" + expression + ")";
 
 });
-
+// Register Service Worker
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(() => console.log("Waguri PWA is ready! ♡"))
+            .catch(error => console.log("Service Worker error:", error));
+    });
+}
