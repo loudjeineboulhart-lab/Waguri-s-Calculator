@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #ffe0ef, #e8d5ff);
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 390px;
+    padding: 25px;
+    background-image: url("./waguri.jpg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+    border: 3px solid white;
+    box-shadow: 0 10px 30px rgba(190, 110, 160, 0.3);
+}
+
+header {
+    text-align: center;
+    color: #d63384;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #bb72a0;
+    margin-top: 8px;
+}
+
+.display {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+    padding: 20px;
+    border-radius: 18px;
+    text-align: right;
+    margin-bottom: 20px;
+    color: #a83273;
+    border: 2px solid white;
+    overflow: hidden;
+}
+
+.current-operand {
+    font-size: 32px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.previous-operand {
+    color: #c77ca8;
+    min-height: 20px;
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 9px;
+}
+
+button {
+    padding: 15px 5px;
+    border: 2px solid white;
+    border-radius: 14px;
+    background: rgba(255, 194, 221, 0.1);
+    backdrop-filter: blur(5px);
+    color: #963c72;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: rgba(255, 145, 197, 0.65);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 145, 197, 0.8);
+}
+
+button:active {
+    transform: scale(0.93);
+    box-shadow: 0 0 20px rgba(255, 145, 197, 1);
+}
+
+button:nth-child(5n) {
+    background: #e5c2ff;
+    color: #803bb5;
+}
+
+button:nth-child(29) {
+    background: #d68aff;
+    color: white;
+}
